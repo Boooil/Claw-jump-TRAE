@@ -1,0 +1,18 @@
+{
+  "agent": {
+    "host": "127.0.0.1",
+    "port": 47653,
+    "timeout_ms": 2000
+  },
+  "cooldowns": {
+    "permission_request_sec": 1.0,
+    "notification_sec": 5.0,
+    "stop_sec": 8.0,
+    "default_sec": 8.0
+  },
+  "mcp": {
+    "name": "trae-hook-mcp",
+    "version": "1.0.0",
+    "log_level": "info"
+  }
+}
